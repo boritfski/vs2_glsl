@@ -1,0 +1,20 @@
+{
+  "bank": "VJ Bori Particle Bank_261126-3",
+  "file": "VS2_ParticleBank_261126-3/VJ Bori Particle Bank_261126-3.vbf",
+  "bytes": 347728,
+  "sha256": "6689eadf7c179f3d92e5d5ab767a9c6ceaf2cf6314c67deeb1db29d2cd39bd9e",
+  "count": 50,
+  "renamed": [
+    "01_Vortex_008_TetraLattice",
+    "02_Orbit_008_NeuralTendril",
+    "03_Burst_008_NebulaParallax",
+    "04_Flow_008_DeepParticleCloud",
+    "05_Geometry_008_WavefrontGrid",
+    "06_Cosmos_008_RecursiveBloom",
+    "07_Organic_008_EchoParticleArc",
+    "08_Rain_008_TopologyShift",
+    "09_Glitch_008_BassStrobeFan",
+    "10_Minimal_008_QuietOrbit"
+  ],
+  "changes": "bank/preset names only; parameter values preserved"
+}
